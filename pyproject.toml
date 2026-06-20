@@ -1,7 +1,7 @@
 [project]
-name = "wuli"
-version = "0.1.0"
-description = "Add your description here"
+name = "hall-effect-plot"
+version = "1.0.0"
+description = ""
 requires-python = ">=3.14"
 dependencies = [
     "matplotlib>=3.11.0",
